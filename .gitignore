@@ -1,0 +1,6 @@
+runs/
+references/
+qa_jiyi/
+
+*.tmp
+*.log

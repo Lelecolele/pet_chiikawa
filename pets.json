@@ -1,0 +1,65 @@
+[
+  {
+    "id": "jiyi",
+    "displayName": "吉伊",
+    "description": "吉伊是一只以 Chiikawa 为灵感、白色圆耳和粉色脸颊显得害羞又勇敢的 Codex 数字宠物。",
+    "path": "pets/jiyi",
+    "preview": "previews/jiyi.png"
+  },
+  {
+    "id": "hachiware",
+    "displayName": "小八",
+    "description": "小八是一只以 Chiikawa Hachiware 为灵感、蓝白配色并总是精神满满的 Codex 数字宠物。",
+    "path": "pets/hachiware",
+    "preview": "previews/hachiware.png"
+  },
+  {
+    "id": "usagi",
+    "displayName": "乌萨奇",
+    "description": "乌萨奇是一只以 Chiikawa うさぎ 为灵感、黄色兔子般外形且活力十足的 Codex 数字宠物。",
+    "path": "pets/usagi",
+    "preview": "previews/usagi.png"
+  },
+  {
+    "id": "shisa",
+    "displayName": "狮萨",
+    "description": "狮萨是一只以 Chiikawa シーサー 为灵感、奶油色与橙色相间的迷你狮犬 Codex 数字宠物。",
+    "path": "pets/shisa",
+    "preview": "previews/shisa.png"
+  },
+  {
+    "id": "momonga",
+    "displayName": "莫莫咖",
+    "description": "莫莫咖是一只以 Chiikawa Momonga 为灵感、白色飞鼠般外形并带有淡蓝蓬松尾巴的 Codex 数字宠物。",
+    "path": "pets/momonga",
+    "preview": "previews/momonga.png"
+  },
+  {
+    "id": "kurimanju",
+    "displayName": "栗馒头",
+    "description": "栗馒头是一只以 Chiikawa Kurimanju 为灵感、栗色头顶和沉稳前辈气质的 Codex 数字宠物。",
+    "path": "pets/kurimanju",
+    "preview": "previews/kurimanju.png"
+  },
+  {
+    "id": "tashi",
+    "displayName": "大师",
+    "description": "大师是一只以 Chiikawa Rakko 为灵感、披着白斗篷并佩剑的海獭导师型 Codex 数字宠物。",
+    "path": "pets/tashi",
+    "preview": "previews/tashi.png"
+  },
+  {
+    "id": "na-haizi",
+    "displayName": "那孩子",
+    "description": "那孩子是一只以 Chiikawa Anoko 为灵感、可爱中带着怪兽感的 Codex 数字宠物。",
+    "path": "pets/na-haizi",
+    "preview": "previews/na-haizi.png"
+  },
+  {
+    "id": "goblin",
+    "displayName": "哥布林",
+    "description": "哥布林是一只以 Chiikawa Goblin 为灵感、圆脸尖耳并穿着破布装的小绿怪 Codex 数字宠物。",
+    "path": "pets/goblin",
+    "preview": "previews/goblin.png"
+  }
+]
